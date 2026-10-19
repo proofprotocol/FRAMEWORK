@@ -4,7 +4,7 @@
 
 **Issuer:** Craig Ellrod, Founder & CEO, Nebulonium, Inc. (d/b/a HACKERverse)  
 **Date:** July 10, 2026  
-**License:** Greater Good Commercial License 1.0 (GGL-C-1.0); text CC BY 4.0 under Part S. See LICENSE.md.
+**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 
 ---
 
@@ -52,7 +52,7 @@ This framework is independently timestamped by two sources at the moment of comm
 
 ## License
 
-CC BY 4.0 - Irrevocable. Attribution to Craig Ellrod / Nebulonium, Inc. required.
+Apache License 2.0 - Irrevocable. Attribution to Craig Ellrod / Nebulonium, Inc. required.
 
 
 ## Foundational Governance
