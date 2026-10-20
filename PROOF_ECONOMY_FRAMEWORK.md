@@ -2,7 +2,7 @@
 
 # The Proof Economy™: A Universal Framework for Machine-Verifiable Truth
 
-**Issuer:** Craig Ellrod
+**Issuer:** Craig Thomas Ellrod
 **Date:** 2026-07-10
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 **Status:** Foundational Framework - v1.0

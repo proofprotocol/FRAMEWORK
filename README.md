@@ -2,7 +2,7 @@
 
 # Proof Economy™ - Universal Framework
 
-**Issuer:** Craig Ellrod  
+**Issuer:** Craig Thomas Ellrod  
 **Date:** July 10, 2026  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 
@@ -52,7 +52,7 @@ This framework is independently timestamped by two sources at the moment of comm
 
 ## License
 
-Apache License 2.0 - Irrevocable. Attribution to Craig Ellrod required.
+Apache License 2.0 - Irrevocable. Attribution to Craig Thomas Ellrod required.
 
 
 ## Foundational Governance
