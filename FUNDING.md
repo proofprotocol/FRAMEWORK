@@ -1,7 +1,7 @@
 # Funding Disclosure
 
 Work: Proof Economy™ - Universal Framework
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 

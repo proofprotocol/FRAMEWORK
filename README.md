@@ -2,7 +2,7 @@
 
 # Proof Economy™ - Universal Framework
 
-**Issuer:** Craig Ellrod, Founder & CEO, Nebulonium, Inc. (d/b/a HACKERverse)  
+**Issuer:** Craig Thomas Ellrod  
 **Date:** July 10, 2026  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 
@@ -32,7 +32,7 @@ The framework covers:
 
 ## Authorship
 
-Authored solely by Craig Ellrod, Founder and CEO of Nebulonium, Inc. (d/b/a HACKERverse), drawing on thirty years of professional practice in offensive cybersecurity, adversarial system evaluation, and technical standards development. No external party contributed to, reviewed, or approved this framework prior to publication.
+Authored solely by Craig Ellrod, drawing on thirty years of professional practice in offensive cybersecurity, adversarial system evaluation, and technical standards development. No external party contributed to, reviewed, or approved this framework prior to publication.
 
 ## Anchoring
 
@@ -52,7 +52,7 @@ This framework is independently timestamped by two sources at the moment of comm
 
 ## License
 
-Apache License 2.0 - Irrevocable. Attribution to Craig Ellrod / Nebulonium, Inc. required.
+Apache License 2.0 - Irrevocable. Attribution to Craig Thomas Ellrod required.
 
 
 ## Foundational Governance
