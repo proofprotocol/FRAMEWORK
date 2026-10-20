@@ -2,7 +2,7 @@
 
 # The Proof Economy™: A Universal Framework for Machine-Verifiable Truth
 
-**Issuer:** Craig Ellrod, Founder & CEO, Nebulonium, Inc. (d/b/a HACKERverse)
+**Issuer:** Craig Thomas Ellrod
 **Date:** 2026-07-10
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 **Status:** Foundational Framework - v1.0
@@ -271,7 +271,7 @@ Verify independently at: https://beacon.nist.gov/beacon/2.0/pulse/last
 
 ## Authorship
 
-This framework was authored solely by Craig Ellrod, Founder and CEO of Nebulonium, Inc. (d/b/a HACKERverse), drawing on thirty years of professional practice in offensive cybersecurity, adversarial system evaluation, and technical standards development. The concepts, frameworks, and principles documented herein were developed independently, without direction or funding from any vendor, standards body, or commercial interest in the governed category.
+This framework was authored solely by Craig Ellrod, drawing on thirty years of professional practice in offensive cybersecurity, adversarial system evaluation, and technical standards development. The concepts, frameworks, and principles documented herein were developed independently, without direction or funding from any vendor, standards body, or commercial interest in the governed category.
 
 No external party contributed to, reviewed, or approved this framework prior to publication.
 
