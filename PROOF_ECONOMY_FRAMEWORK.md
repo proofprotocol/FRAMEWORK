@@ -1,4 +1,4 @@
-> **Zenodo DOI:** [10.5281/zenodo.21379780](https://doi.org/10.5281/zenodo.21379780) — Published 2026-07-15
+> **Zenodo DOI:** [10.5281/zenodo.21379780](https://doi.org/10.5281/zenodo.21379780) - Published 2026-07-15
 
 # The Proof Economy™: A Universal Framework for Machine-Verifiable Truth
 
@@ -177,10 +177,10 @@ The Proof Economy™ requires governance that cannot be captured by the parties 
 
 ## Prior Art and Origination
 
-The Proof Economy™ as a named category was coined by Craig Ellrod in May 2025. The following foundational concepts were publicly disclosed prior to any competing framework:
+The Proof Economy™ as a named category was first published by Craig Ellrod on 25 September 2025 and captured by the Internet Archive on 6 October 2025. The practice it names, proving a product under adversarial pressure instead of taking the vendor's word, is documented from 2007 onward at https://github.com/proofprotocol/PROOF-OF-EFFICACY-LINEAGE-PUBLIC. The following foundational concepts were publicly disclosed prior to any competing framework:
 
-- Proof Economy™ as a market category (May 2025)
-- Continuous Adversarial Evaluation™ / CAE (May 2025)
+- Proof Economy™ as a market category (25 September 2025)
+- Continuous Adversarial Evaluation™ / CAE (18 September 2025)
 - Proof Protocol (PP-SPEC-001) architecture including AEU, VPE, VPS, five-tier corroboration model, NIST Beacon pre-execution commitment (2025–2026)
 - ProofRegister™ as a public proof ledger (2025–2026)
 - Proof-first conformance as a standards principle (2025–2026)
@@ -190,7 +190,7 @@ The Proof Economy™ as a named category was coined by Craig Ellrod in May 2025.
 
 All of the above are irrevocably Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
-Gartner's Adversarial Exposure Validation (AEV) category, published March 2026, postdates the Proof Economy™ coinage by approximately ten months.
+Gartner's Adversarial Exposure Validation (AEV) category, published March 2026, postdates the first publication of the Proof Economy™ by approximately six months.
 
 ---
 
