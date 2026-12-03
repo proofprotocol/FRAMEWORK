@@ -4,7 +4,7 @@
 
 **Issuer:** Craig Thomas Ellrod  
 **Date:** July 10, 2026  
-**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
+**License:** Proof Protocol License 1.1; text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. See LICENSE.md.
 
 ---
 

@@ -4,7 +4,7 @@
 
 **Issuer:** Craig Thomas Ellrod
 **Date:** 2026-07-10
-**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
+**License:** Proof Protocol License 1.1; text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. See LICENSE.md.
 **Status:** Foundational Framework - v1.0
 
 ---
@@ -159,7 +159,7 @@ Risk assessment inputs, loss prevention claims, security posture representations
 
 ## Governance Principles
 
-The Proof Economy™ requires governance that cannot be captured by the parties whose self-attestation it replaces. The following principles are irrevocably Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+The Proof Economy™ requires governance that cannot be captured by the parties whose self-attestation it replaces. The following principles are irrevocably Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 1. **Practitioners and buyers govern.** The parties who rely on proof artifacts hold the top seats. The parties whose claims are being proven do not govern the standards that govern them.
 
@@ -188,7 +188,7 @@ The Proof Economy™ as a named category was first published by Craig Ellrod on 
 - PESA governance model including vendor recusal principle (2026)
 - Self-attestation insufficiency doctrine in conformance standards (2026)
 
-All of the above are irrevocably Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+All of the above are irrevocably Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Gartner's Adversarial Exposure Validation (AEV) category, published March 2026, postdates the first publication of the Proof Economy™ by approximately six months.
 
@@ -277,4 +277,4 @@ No external party contributed to, reviewed, or approved this framework prior to 
 
 ---
 
-*This document is Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+*This document is Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
