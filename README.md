@@ -4,7 +4,7 @@
 
 **Issuer:** Craig Thomas Ellrod  
 **Date:** July 10, 2026  
-**License:** Proof Protocol License 1.1; text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. See LICENSE.md.
+**License:** Proof Protocol License 1.1; text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). See LICENSE.md.
 
 ---
 
@@ -52,7 +52,7 @@ This framework is independently timestamped by two sources at the moment of comm
 
 ## License
 
-Apache License 2.0 - Irrevocable. Attribution to Craig Thomas Ellrod required.
+CC BY 4.0 (earlier releases Apache License 2.0, irrevocable). Attribution to Craig Thomas Ellrod required.
 
 
 ## Foundational Governance
