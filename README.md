@@ -15,7 +15,7 @@ The Proof Economy™ is not a cybersecurity standard. It is the next layer of tr
 ## Cite as
 
 Ellrod, C. (2026). Proof Economy Universal Framework.
-Proof Economy Standards Alliance (PESA). https://doi.org/10.5281/zenodo.21379780
+Zenodo. https://doi.org/10.5281/zenodo.21379780
 
 ## Document
 
